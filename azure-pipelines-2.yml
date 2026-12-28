@@ -84,6 +84,7 @@ stages:
         azureSubscription: '$(azureServiceConnection)'
         KeyVaultName: '$(keyVaultName)'
         SecretsFilter: '*'
+        RunAsPreJob: true
 
     - script: |
         cd $(Pipeline.Workspace)/app
